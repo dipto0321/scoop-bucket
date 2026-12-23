@@ -1,12 +1,12 @@
 {
-    "version": "1.2.4",
+    "version": "1.2.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dipto0321/nodeup/releases/download/v1.2.4/nodeup_1.2.4_windows_amd64.zip",
+            "url": "https://github.com/dipto0321/nodeup/releases/download/v1.2.5/nodeup_1.2.5_windows_amd64.zip",
             "bin": [
                 "nodeup.exe"
             ],
-            "hash": "10d462888a6217fc1ce11dcb44c816e26042d955a0fc29a4355bbed53b52a522"
+            "hash": "62940460921f5fef1908cb1824583ab744a7276b7a26723045c02429943051a7"
         }
     },
     "homepage": "https://github.com/dipto0321/nodeup",
